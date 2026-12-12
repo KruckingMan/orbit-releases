@@ -1,0 +1,98 @@
+<p align="center">
+  <img src="capturas/logo.png" width="96" alt="Logo de Orbit">
+</p>
+
+<h1 align="center">Orbit</h1>
+
+<p align="center">
+  <b>Tu día, tus estudios, tu dinero y tus viajes en una sola app.</b><br>
+  Gratis · En español · Para PC, móvil y navegador
+</p>
+
+<p align="center">
+  <a href="https://orbit.miorbit.workers.dev"><b>🌐 Abrir Orbit en el navegador</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/KruckingMan/orbit-releases/releases/latest"><b>⬇️ Descargar para Windows</b></a>
+</p>
+
+<p align="center">
+  <img src="capturas/inicio.png" alt="Pantalla de inicio de Orbit" width="900">
+</p>
+
+---
+
+## ¿Qué es Orbit?
+
+Orbit es un organizador personal que junta en un mismo sitio lo que normalmente tienes repartido en cinco apps distintas: tareas, agenda, hábitos, notas, gastos, bolsa, viajes y estudios. Incluye **JARVIS**, un asistente con inteligencia artificial que conoce tus datos y te ayuda a organizarte, también por voz.
+
+Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funciona sin conexión.
+
+## Qué puedes hacer
+
+| | |
+|---|---|
+| 🏠 **Inicio** | Resumen del día preparado por JARVIS, agenda, tiempo, hábitos y tu puntuación de «día perfecto». |
+| ✅ **Tareas y calendario** | Añade tareas escribiendo o dictando, con recordatorios y avisos en el móvil. |
+| 🔥 **Hábitos** | Marca cada día lo que has hecho y mantén tus rachas. |
+| ✎ **Notas rápidas** | Ideas y listas que se guardan solas y se sincronizan. |
+| 💶 **Gastos** | Importa el Excel de movimientos de tu banco, mira en qué se te va el dinero, pon un presupuesto y detecta tus suscripciones. Haz una foto a un ticket y JARVIS lo apunta. |
+| 📈 **Bolsa** | Cartera, lista de seguimiento, análisis, objetivos, avisos de precio y **práctica con dinero ficticio** para aprender sin arriesgar nada. |
+| ✈️ **Viajes** | Planifica itinerarios, busca vuelos y alojamiento, guarda tus reservas y la lista de equipaje. |
+| 🎓 **Estudio y universidad** | Sesiones de estudio, modo concentración, entregas de Moodle y **apuntes con JARVIS**: sube un PDF o una foto y te hace un resumen, un test y tarjetas de repaso. |
+| 🎧 **Música** | Ruido blanco, rosa y marrón, lluvia, olas o chimenea para concentrarte, y tus playlists de Spotify a mano. |
+| 🤖 **JARVIS** | Chatea con tus datos («¿cuánto he gastado este mes en comida?»), dale órdenes por voz y deja que te recuerde cosas. |
+| 🔎 **Búsqueda** | Pulsa `Ctrl K` y encuentra cualquier tarea, nota, gasto o viaje. |
+
+<p align="center">
+  <img src="capturas/gastos.png" alt="Gastos del mes" width="440">
+  <img src="capturas/practica.png" alt="Práctica de bolsa con dinero ficticio" width="440">
+</p>
+<p align="center">
+  <img src="capturas/habitos.png" alt="Hábitos" width="440">
+  <img src="capturas/notas.png" alt="Notas rápidas" width="440">
+</p>
+<p align="center">
+  <img src="capturas/movil.png" alt="Orbit en el móvil" width="260">
+</p>
+
+## Cómo empezar
+
+### Opción recomendada: desde el navegador (PC, Mac, Android o iPhone)
+
+1. Abre **[orbit.miorbit.workers.dev](https://orbit.miorbit.workers.dev)**.
+2. Pulsa **Instalar Orbit** (en Inicio o en Ajustes). En Chrome o Edge también puedes usar el icono de instalar de la barra de direcciones; en iPhone, *Compartir → Añadir a pantalla de inicio*.
+3. Ya tienes Orbit como una app más, con su icono, y se actualiza sola.
+
+### App de escritorio para Windows
+
+1. Ve a **[la última versión](https://github.com/KruckingMan/orbit-releases/releases/latest)** y descarga `Orbit-Setup-….exe`.
+2. Ábrelo. Como Orbit es un proyecto independiente y el instalador no tiene firma de pago, Windows puede avisarte:
+   - **«Windows protegió su PC» (SmartScreen):** pulsa *Más información → Ejecutar de todas formas*.
+   - **«Control inteligente de aplicaciones bloqueó…»:** en algunos Windows 11 esta función no deja instalar programas sin firma y no hay botón para saltarlo. En ese caso usa la versión del navegador (arriba): es la misma app.
+3. La app de escritorio se actualiza sola cuando sale una versión nueva y añade un widget flotante con tus tareas y la música.
+
+### JARVIS (opcional)
+
+JARVIS usa la inteligencia artificial Gemini de Google. Para activarlo necesitas una **clave gratuita de Gemini**: Orbit te explica cómo conseguirla en un minuto la primera vez que lo abres. Sin clave, todo lo demás funciona igual.
+
+## Privacidad
+
+- Tus datos se guardan **en tu dispositivo**. Si inicias sesión con Google, se copian a tu espacio privado en la nube (Firebase) para tenerlos en el móvil y en el PC. Nadie más puede leerlos.
+- Puedes **borrar tus datos de la nube** cuando quieras desde *Ajustes*.
+- Tu clave de Gemini se queda en tu dispositivo; las preguntas a JARVIS van directamente de tu dispositivo a Google.
+- Orbit no tiene anuncios ni vende datos.
+
+Más detalles en la **[política de privacidad](https://orbit.miorbit.workers.dev/privacy.html)**.
+
+## ¿Dudas o ideas?
+
+Abre una [incidencia en este repositorio](https://github.com/KruckingMan/orbit-releases/issues) o usa el contacto de la [política de privacidad](https://orbit.miorbit.workers.dev/privacy.html).
+
+## Créditos
+
+- El motor de ruido blanco, rosa y marrón de la sección Música está basado en **[Rumor](https://github.com/YusteMa/rumor)** de YusteMa (licencia MIT).
+- Hecho con Electron, Firebase, SheetJS y Cloudflare Workers.
+
+---
+
+<sub>Este repositorio solo contiene las versiones publicadas de la app de escritorio. Las descargas están en <a href="https://github.com/KruckingMan/orbit-releases/releases">Releases</a>.</sub>
