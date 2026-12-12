@@ -31,7 +31,8 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 
 | | |
 |---|---|
-| 🏠 **Inicio** | Resumen del día preparado por JARVIS, agenda, tiempo, hábitos y tu puntuación de «día perfecto». |
+| 🏠 **Inicio** | Resumen del día preparado por JARVIS, agenda, tiempo, hábitos y tu puntuación de «día perfecto». En modo claro u oscuro. |
+| 🪟 **Widget de escritorio** | Tus tareas siempre a mano en Windows, en tamaño grande (con música), compacto o como una píldora flotante. |
 | ✅ **Tareas y calendario** | Añade tareas escribiendo o dictando, con recordatorios y avisos en el móvil. |
 | 🔥 **Hábitos** | Marca cada día lo que has hecho y mantén tus rachas. |
 | ✎ **Notas rápidas** | Ideas y listas que se guardan solas y se sincronizan. |
@@ -52,7 +53,13 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
   <img src="capturas/notas.png" alt="Notas rápidas" width="440">
 </p>
 <p align="center">
+  <img src="capturas/inicio-oscuro.png" alt="Orbit en modo oscuro" width="900">
+</p>
+<p align="center">
   <img src="capturas/movil.png" alt="Orbit en el móvil" width="260">
+</p>
+<p align="center">
+  <img src="capturas/widget.png" alt="Widget flotante de escritorio en tamaño grande, compacto y píldora" width="900">
 </p>
 
 ## Cómo empezar
