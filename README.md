@@ -47,7 +47,8 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 | 🗓️ **Horario de clases** | Orbit reconoce tus clases en el calendario que ya importaste (de la web de horarios de tu universidad) y te enseña tu semana y la próxima clase. Sin apuntarlo dos veces y sin llenarte las tareas de clases. |
 | ⭐ **Expediente** | Tus notas y tu media ponderada por créditos. Pon el peso de cada parte (parcial, prácticas…) y Orbit te dice **qué nota necesitas** para aprobar o llegar a tu objetivo. |
 | 🎧 **Música** | Ruido blanco, rosa y marrón, lluvia, olas o chimenea para concentrarte, y tus playlists de Spotify a mano. |
-| 🤖 **JARVIS** | Chatea con tus datos («¿cuánto he gastado este mes en comida?»), dale órdenes por voz y deja que te recuerde cosas. En el PC, activa **«Oye JARVIS»** y háblale sin tocar nada. |
+| 🤖 **JARVIS** | Chatea con tus datos («¿cuánto he gastado este mes en comida?»), dale órdenes por voz y deja que te recuerde cosas. En el PC, activa **«Oye JARVIS»** y háblale sin tocar nada: ves en pantalla lo que vas diciendo y te contesta en voz alta. Si se acaban las consultas gratis de un modelo de Gemini, usa otro sin que hagas nada. |
+| 🧭 **Tu menú** | Ordena el menú de la izquierda, oculta lo que no uses y junta secciones en un solo botón con pestañas arriba (por ejemplo **Universidad, Expediente, Planificador y Estudiar**). Vale también para el «Más» del móvil. |
 | 🔎 **Búsqueda** | Pulsa `Ctrl K` y encuentra cualquier tarea, nota, gasto o viaje. |
 | 💾 **Copia de seguridad** | Descarga un archivo con todos tus datos cuando quieras; Orbit te lo recuerda una vez al mes. |
 
@@ -73,7 +74,11 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 </p>
 <p align="center">
   <img src="capturas/notas.png" alt="Notas rápidas" width="440">
-  <img src="capturas/oye-jarvis.png" alt="«Oye JARVIS» activado en la app de escritorio" width="440">
+  <img src="capturas/oye-jarvis-escucha.png" alt="«Oye JARVIS» escuchando: se ve en directo lo que dices" width="440">
+</p>
+<p align="center">
+  <img src="capturas/menu.png" alt="Tu menú: ordenar, ocultar y juntar secciones con pestañas" width="440">
+  <img src="capturas/expediente.png" alt="Universidad, Expediente, Planificador y Estudiar juntos, con pestañas arriba" width="440">
 </p>
 <p align="center">
   <img src="capturas/inicio-oscuro.png" alt="Orbit en modo oscuro" width="900">
@@ -82,6 +87,7 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
   <img src="capturas/movil.png" alt="Orbit en el móvil" width="260">
   <img src="capturas/movil-expediente.png" alt="Expediente en el móvil" width="260">
   <img src="capturas/movil-compra.png" alt="Lista de la compra en el móvil" width="260">
+  <img src="capturas/movil-menu.png" alt="Menú «Más» del móvil con las secciones agrupadas" width="260">
 </p>
 <p align="center">
   <img src="capturas/widget.png" alt="Widget flotante de escritorio en tamaño grande, compacto y píldora" width="900">
