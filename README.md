@@ -37,7 +37,9 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 | 🎂 **Cumpleaños** | Apunta los cumpleaños de tu gente, Orbit te avisa dos semanas antes y JARVIS te da ideas de regalo según tu presupuesto. |
 | 🔥 **Hábitos** | Marca cada día lo que has hecho y mantén tus rachas. |
 | ✎ **Notas rápidas** | Ideas y listas que se guardan solas y se sincronizan, también con textos largos. |
-| 💶 **Gastos** | Importa el Excel de movimientos de tu banco, mira en qué se te va el dinero, pon un presupuesto y detecta tus suscripciones. Haz una foto a un ticket y JARVIS lo apunta. |
+| 💶 **Gastos** | Arrastra el Excel de movimientos de tu banco **a cualquier parte de Orbit** y se importa solo. Mira en qué se te va el dinero, pon un presupuesto y haz una foto a un ticket para que JARVIS lo apunte. |
+| ↻ **Suscripciones** | Orbit encuentra solo lo que te cobran cada mes o cada año, te **avisa antes de cada cobro** (tú eliges cuándo) y tiene un botón **«Darme de baja»** que te lleva a la página para cancelarla. Si te das de baja, te dice cuánto te ahorras. |
+| 🛒 **Lista de la compra** | Apunta lo que falta o díselo a JARVIS («apunta leche y huevos»). Se ordena sola por pasillos y la tachas en el súper desde el móvil. **Compártela con un enlace**: quien viva contigo puede verla y añadir cosas aunque no use Orbit. |
 | 🐷 **Huchas de ahorro** | Crea metas («Viaje a Lisboa: 450 €») y Orbit te dice cuánto apartar al mes y a la semana para llegar a tiempo. |
 | 📈 **Bolsa** | Cartera, lista de seguimiento, análisis, objetivos, avisos de precio y **práctica con dinero ficticio** para aprender sin arriesgar nada. |
 | ✈️ **Viajes** | Mapa del mundo con los países que has visitado y los que quieres conocer, itinerarios, búsqueda de vuelos y alojamiento, tus reservas, la lista de equipaje y **cuentas compartidas**: apunta quién pagó qué y Orbit te dice quién le debe a quién con el menor número de pagos. |
@@ -45,10 +47,14 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 | 🗓️ **Horario de clases** | Orbit reconoce tus clases en el calendario que ya importaste (de la web de horarios de tu universidad) y te enseña tu semana y la próxima clase. Sin apuntarlo dos veces y sin llenarte las tareas de clases. |
 | ⭐ **Expediente** | Tus notas y tu media ponderada por créditos. Pon el peso de cada parte (parcial, prácticas…) y Orbit te dice **qué nota necesitas** para aprobar o llegar a tu objetivo. |
 | 🎧 **Música** | Ruido blanco, rosa y marrón, lluvia, olas o chimenea para concentrarte, y tus playlists de Spotify a mano. |
-| 🤖 **JARVIS** | Chatea con tus datos («¿cuánto he gastado este mes en comida?»), dale órdenes por voz y deja que te recuerde cosas. |
+| 🤖 **JARVIS** | Chatea con tus datos («¿cuánto he gastado este mes en comida?»), dale órdenes por voz y deja que te recuerde cosas. En el PC, activa **«Oye JARVIS»** y háblale sin tocar nada. |
 | 🔎 **Búsqueda** | Pulsa `Ctrl K` y encuentra cualquier tarea, nota, gasto o viaje. |
 | 💾 **Copia de seguridad** | Descarga un archivo con todos tus datos cuando quieras; Orbit te lo recuerda una vez al mes. |
 
+<p align="center">
+  <img src="capturas/compra.png" alt="Lista de la compra ordenada por pasillos" width="440">
+  <img src="capturas/suscripciones.png" alt="Suscripciones con aviso antes del cobro y botón para darse de baja" width="440">
+</p>
 <p align="center">
   <img src="capturas/gastos.png" alt="Gastos del mes" width="440">
   <img src="capturas/practica.png" alt="Práctica de bolsa con dinero ficticio" width="440">
@@ -67,6 +73,7 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 </p>
 <p align="center">
   <img src="capturas/notas.png" alt="Notas rápidas" width="440">
+  <img src="capturas/oye-jarvis.png" alt="«Oye JARVIS» activado en la app de escritorio" width="440">
 </p>
 <p align="center">
   <img src="capturas/inicio-oscuro.png" alt="Orbit en modo oscuro" width="900">
@@ -74,6 +81,7 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 <p align="center">
   <img src="capturas/movil.png" alt="Orbit en el móvil" width="260">
   <img src="capturas/movil-expediente.png" alt="Expediente en el móvil" width="260">
+  <img src="capturas/movil-compra.png" alt="Lista de la compra en el móvil" width="260">
 </p>
 <p align="center">
   <img src="capturas/widget.png" alt="Widget flotante de escritorio en tamaño grande, compacto y píldora" width="900">
@@ -104,6 +112,8 @@ JARVIS usa la inteligencia artificial Gemini de Google. Para activarlo necesitas
 - Tus datos se guardan **en tu dispositivo**. Si inicias sesión con Google, se copian a tu espacio privado en la nube (Firebase) para tenerlos en el móvil y en el PC. Nadie más puede leerlos.
 - Puedes **borrar tus datos de la nube** cuando quieras desde *Ajustes*.
 - Tu clave de Gemini se queda en tu dispositivo; las preguntas a JARVIS van directamente de tu dispositivo a Google.
+- «Oye JARVIS» escucha **dentro de tu PC, sin internet**: solo lo que dices después de «Oye JARVIS» se manda a JARVIS.
+- La lista de la compra solo sale de tu dispositivo si la compartes: entonces se guarda en el servidor de Orbit y la ve quien tenga el enlace.
 - Orbit no tiene anuncios ni vende datos.
 
 Más detalles en la **[política de privacidad](https://orbit.miorbit.workers.dev/privacy.html)**.
@@ -115,6 +125,7 @@ Abre una [incidencia en este repositorio](https://github.com/KruckingMan/orbit-r
 ## Créditos
 
 - El motor de ruido blanco, rosa y marrón de la sección Música está basado en **[Rumor](https://github.com/YusteMa/rumor)** de YusteMa (licencia MIT).
+- «Oye JARVIS» usa **[vosk-browser](https://github.com/ccoreilly/vosk-browser)** y el modelo pequeño en español de **[Vosk](https://alphacephei.com/vosk/)** (licencia Apache-2.0).
 - Hecho con Electron, Firebase, SheetJS y Cloudflare Workers.
 
 ---
