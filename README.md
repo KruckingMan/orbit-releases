@@ -31,7 +31,7 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 
 | | |
 |---|---|
-| 🏠 **Inicio** | Resumen del día preparado por JARVIS, agenda, tiempo, hábitos, aviso de cumpleaños cercanos y tu puntuación de «día perfecto». En modo claro u oscuro, y adaptado al móvil. |
+| 🏠 **Inicio** | Resumen del día preparado por JARVIS, agenda, tiempo, hábitos, tu próxima clase, aviso de cumpleaños cercanos y tu puntuación de «día perfecto». **Ordena u oculta las tarjetas a tu gusto.** En modo claro u oscuro, y adaptado al móvil. |
 | 🪟 **Widget de escritorio** | Tus tareas siempre a mano en Windows, en tamaño grande (con música), compacto o como una píldora flotante. |
 | ✅ **Tareas y calendario** | Añade tareas escribiendo o dictando, con recordatorios y avisos en el móvil. |
 | 🎂 **Cumpleaños** | Apunta los cumpleaños de tu gente, Orbit te avisa dos semanas antes y JARVIS te da ideas de regalo según tu presupuesto. |
@@ -40,12 +40,14 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 | 💶 **Gastos** | Importa el Excel de movimientos de tu banco, mira en qué se te va el dinero, pon un presupuesto y detecta tus suscripciones. Haz una foto a un ticket y JARVIS lo apunta. |
 | 🐷 **Huchas de ahorro** | Crea metas («Viaje a Lisboa: 450 €») y Orbit te dice cuánto apartar al mes y a la semana para llegar a tiempo. |
 | 📈 **Bolsa** | Cartera, lista de seguimiento, análisis, objetivos, avisos de precio y **práctica con dinero ficticio** para aprender sin arriesgar nada. |
-| ✈️ **Viajes** | Mapa del mundo con los países que has visitado y los que quieres conocer, itinerarios, búsqueda de vuelos y alojamiento, tus reservas y la lista de equipaje. |
+| ✈️ **Viajes** | Mapa del mundo con los países que has visitado y los que quieres conocer, itinerarios, búsqueda de vuelos y alojamiento, tus reservas, la lista de equipaje y **cuentas compartidas**: apunta quién pagó qué y Orbit te dice quién le debe a quién con el menor número de pagos. |
 | 🎓 **Estudio y universidad** | Sesiones de estudio, modo concentración, entregas de Moodle (las que quitas no vuelven a aparecer) y **apuntes con JARVIS**: sube un PDF o una foto y te hace un resumen, un test y tarjetas de repaso. |
+| 🗓️ **Horario de clases** | Orbit reconoce tus clases en el calendario que ya importaste (de la web de horarios de tu universidad) y te enseña tu semana y la próxima clase. Sin apuntarlo dos veces y sin llenarte las tareas de clases. |
 | ⭐ **Expediente** | Tus notas y tu media ponderada por créditos. Pon el peso de cada parte (parcial, prácticas…) y Orbit te dice **qué nota necesitas** para aprobar o llegar a tu objetivo. |
 | 🎧 **Música** | Ruido blanco, rosa y marrón, lluvia, olas o chimenea para concentrarte, y tus playlists de Spotify a mano. |
 | 🤖 **JARVIS** | Chatea con tus datos («¿cuánto he gastado este mes en comida?»), dale órdenes por voz y deja que te recuerde cosas. |
 | 🔎 **Búsqueda** | Pulsa `Ctrl K` y encuentra cualquier tarea, nota, gasto o viaje. |
+| 💾 **Copia de seguridad** | Descarga un archivo con todos tus datos cuando quieras; Orbit te lo recuerda una vez al mes. |
 
 <p align="center">
   <img src="capturas/gastos.png" alt="Gastos del mes" width="440">
@@ -54,6 +56,10 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 <p align="center">
   <img src="capturas/expediente.png" alt="Expediente con media y nota necesaria" width="440">
   <img src="capturas/cumples.png" alt="Cumpleaños con ideas de regalo" width="440">
+</p>
+<p align="center">
+  <img src="capturas/clases.png" alt="Horario de clases sacado del calendario" width="440">
+  <img src="capturas/cuentas.png" alt="Cuentas compartidas de un viaje" width="440">
 </p>
 <p align="center">
   <img src="capturas/mapa.png" alt="Mapa del mundo con países visitados" width="440">
