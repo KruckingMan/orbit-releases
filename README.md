@@ -23,7 +23,7 @@
 
 ## ¿Qué es Orbit?
 
-Orbit es un organizador personal que junta en un mismo sitio lo que normalmente tienes repartido en cinco apps distintas: tareas, agenda, hábitos, notas, gastos, bolsa, viajes y estudios. Incluye **JARVIS**, un asistente con inteligencia artificial que conoce tus datos y te ayuda a organizarte, también por voz.
+Orbit es un organizador personal que junta en un mismo sitio lo que normalmente tienes repartido en cinco apps distintas: tareas, agenda, hábitos, notas, gastos y ahorro, bolsa, viajes y estudios. Incluye **JARVIS**, un asistente con inteligencia artificial que conoce tus datos y te ayuda a organizarte, también por voz.
 
 Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funciona sin conexión.
 
@@ -31,15 +31,18 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 
 | | |
 |---|---|
-| 🏠 **Inicio** | Resumen del día preparado por JARVIS, agenda, tiempo, hábitos y tu puntuación de «día perfecto». En modo claro u oscuro. |
+| 🏠 **Inicio** | Resumen del día preparado por JARVIS, agenda, tiempo, hábitos, aviso de cumpleaños cercanos y tu puntuación de «día perfecto». En modo claro u oscuro, y adaptado al móvil. |
 | 🪟 **Widget de escritorio** | Tus tareas siempre a mano en Windows, en tamaño grande (con música), compacto o como una píldora flotante. |
 | ✅ **Tareas y calendario** | Añade tareas escribiendo o dictando, con recordatorios y avisos en el móvil. |
+| 🎂 **Cumpleaños** | Apunta los cumpleaños de tu gente, Orbit te avisa dos semanas antes y JARVIS te da ideas de regalo según tu presupuesto. |
 | 🔥 **Hábitos** | Marca cada día lo que has hecho y mantén tus rachas. |
-| ✎ **Notas rápidas** | Ideas y listas que se guardan solas y se sincronizan. |
+| ✎ **Notas rápidas** | Ideas y listas que se guardan solas y se sincronizan, también con textos largos. |
 | 💶 **Gastos** | Importa el Excel de movimientos de tu banco, mira en qué se te va el dinero, pon un presupuesto y detecta tus suscripciones. Haz una foto a un ticket y JARVIS lo apunta. |
+| 🐷 **Huchas de ahorro** | Crea metas («Viaje a Lisboa: 450 €») y Orbit te dice cuánto apartar al mes y a la semana para llegar a tiempo. |
 | 📈 **Bolsa** | Cartera, lista de seguimiento, análisis, objetivos, avisos de precio y **práctica con dinero ficticio** para aprender sin arriesgar nada. |
-| ✈️ **Viajes** | Planifica itinerarios, busca vuelos y alojamiento, guarda tus reservas y la lista de equipaje. |
-| 🎓 **Estudio y universidad** | Sesiones de estudio, modo concentración, entregas de Moodle y **apuntes con JARVIS**: sube un PDF o una foto y te hace un resumen, un test y tarjetas de repaso. |
+| ✈️ **Viajes** | Mapa del mundo con los países que has visitado y los que quieres conocer, itinerarios, búsqueda de vuelos y alojamiento, tus reservas y la lista de equipaje. |
+| 🎓 **Estudio y universidad** | Sesiones de estudio, modo concentración, entregas de Moodle (las que quitas no vuelven a aparecer) y **apuntes con JARVIS**: sube un PDF o una foto y te hace un resumen, un test y tarjetas de repaso. |
+| ⭐ **Expediente** | Tus notas y tu media ponderada por créditos. Pon el peso de cada parte (parcial, prácticas…) y Orbit te dice **qué nota necesitas** para aprobar o llegar a tu objetivo. |
 | 🎧 **Música** | Ruido blanco, rosa y marrón, lluvia, olas o chimenea para concentrarte, y tus playlists de Spotify a mano. |
 | 🤖 **JARVIS** | Chatea con tus datos («¿cuánto he gastado este mes en comida?»), dale órdenes por voz y deja que te recuerde cosas. |
 | 🔎 **Búsqueda** | Pulsa `Ctrl K` y encuentra cualquier tarea, nota, gasto o viaje. |
@@ -49,7 +52,14 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
   <img src="capturas/practica.png" alt="Práctica de bolsa con dinero ficticio" width="440">
 </p>
 <p align="center">
+  <img src="capturas/expediente.png" alt="Expediente con media y nota necesaria" width="440">
+  <img src="capturas/cumples.png" alt="Cumpleaños con ideas de regalo" width="440">
+</p>
+<p align="center">
+  <img src="capturas/mapa.png" alt="Mapa del mundo con países visitados" width="440">
   <img src="capturas/habitos.png" alt="Hábitos" width="440">
+</p>
+<p align="center">
   <img src="capturas/notas.png" alt="Notas rápidas" width="440">
 </p>
 <p align="center">
@@ -57,6 +67,7 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 </p>
 <p align="center">
   <img src="capturas/movil.png" alt="Orbit en el móvil" width="260">
+  <img src="capturas/movil-expediente.png" alt="Expediente en el móvil" width="260">
 </p>
 <p align="center">
   <img src="capturas/widget.png" alt="Widget flotante de escritorio en tamaño grande, compacto y píldora" width="900">
