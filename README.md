@@ -31,7 +31,7 @@
 
 Orbit es un organizador personal que junta en un mismo sitio lo que normalmente tienes repartido en cinco apps distintas: tareas, agenda, hábitos, notas, gastos y ahorro, bolsa, viajes y estudios. Incluye **JARVIS**, un asistente con inteligencia artificial que conoce tus datos y te ayuda a organizarte, también por voz.
 
-Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funciona sin conexión.
+Todo se sincroniza al momento entre tus dispositivos si inicias sesión con Google (lo que apuntas en el móvil aparece en el PC sin recargar ni cambiar de pantalla), y funciona sin conexión.
 
 ## Qué puedes hacer
 
