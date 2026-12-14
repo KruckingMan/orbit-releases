@@ -21,6 +21,12 @@
 
 ---
 
+## Novedades de la versión 1.1.0
+
+- ⚙️ **Ajustes ordenados por temas**: Cuenta y sincronización, Apariencia y menú, JARVIS, Avisos, Copia de seguridad, Avanzado y Acerca de. Con un **buscador** para encontrar cualquier ajuste («voz», «copia», «menú»…), en el PC y en el móvil.
+- 🏋️ **Gimnasio y deporte**: rutinas, series con kilos, gráfica de progreso, récords y JARVIS apunta tus entrenos.
+- 🧭 **Tu menú**: ordena, oculta y junta secciones con pestañas; **«Oye JARVIS»** mejorado.
+
 ## ¿Qué es Orbit?
 
 Orbit es un organizador personal que junta en un mismo sitio lo que normalmente tienes repartido en cinco apps distintas: tareas, agenda, hábitos, notas, gastos y ahorro, bolsa, viajes y estudios. Incluye **JARVIS**, un asistente con inteligencia artificial que conoce tus datos y te ayuda a organizarte, también por voz.
@@ -51,6 +57,7 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 | 🤖 **JARVIS** | Chatea con tus datos («¿cuánto he gastado este mes en comida?»), dale órdenes por voz y deja que te recuerde cosas. En el PC, activa **«Oye JARVIS»** y háblale sin tocar nada: ves en pantalla lo que vas diciendo y te contesta en voz alta. Si se acaban las consultas gratis de un modelo de Gemini, usa otro sin que hagas nada. |
 | 🧭 **Tu menú** | Ordena el menú de la izquierda, oculta lo que no uses y junta secciones en un solo botón con pestañas arriba (por ejemplo **Universidad, Expediente, Planificador y Estudiar**). Vale también para el «Más» del móvil. |
 | 🔎 **Búsqueda** | Pulsa `Ctrl K` y encuentra cualquier tarea, nota, gasto o viaje. |
+| ⚙️ **Ajustes ordenados** | Todos los ajustes agrupados por temas (cuenta, apariencia y menú, JARVIS, avisos, copia, avanzado) y un buscador para encontrar cualquiera al momento. |
 | 💾 **Copia de seguridad** | Descarga un archivo con todos tus datos cuando quieras; Orbit te lo recuerda una vez al mes. |
 
 <p align="center">
@@ -82,6 +89,9 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
   <img src="capturas/oye-jarvis-escucha.png" alt="«Oye JARVIS» escuchando: se ve en directo lo que dices" width="440">
 </p>
 <p align="center">
+  <img src="capturas/ajustes.png" alt="Ajustes ordenados por temas, con buscador" width="900">
+</p>
+<p align="center">
   <img src="capturas/menu.png" alt="Tu menú: ordenar, ocultar y juntar secciones con pestañas" width="440">
   <img src="capturas/expediente.png" alt="Universidad, Expediente, Planificador y Estudiar juntos, con pestañas arriba" width="440">
 </p>
@@ -94,6 +104,7 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
   <img src="capturas/movil-compra.png" alt="Lista de la compra en el móvil" width="260">
   <img src="capturas/movil-gimnasio.png" alt="Gimnasio en el móvil" width="260">
   <img src="capturas/movil-menu.png" alt="Menú «Más» del móvil con las secciones agrupadas" width="260">
+  <img src="capturas/movil-ajustes.png" alt="Ajustes en el móvil, con los temas arriba" width="260">
 </p>
 <p align="center">
   <img src="capturas/widget.png" alt="Widget flotante de escritorio en tamaño grande, compacto y píldora" width="900">
