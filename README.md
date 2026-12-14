@@ -36,6 +36,7 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 | ✅ **Tareas y calendario** | Añade tareas escribiendo o dictando, con recordatorios y avisos en el móvil. |
 | 🎂 **Cumpleaños** | Apunta los cumpleaños de tu gente, Orbit te avisa dos semanas antes y JARVIS te da ideas de regalo según tu presupuesto. |
 | 🔥 **Hábitos** | Marca cada día lo que has hecho y mantén tus rachas. |
+| 🏋️ **Gimnasio y deporte** | Crea tus rutinas (Pierna, Empuje…), pulsa Empezar y marca cada serie con sus repeticiones y kilos; Orbit te propone el peso de la última vez. Mira la **gráfica de cada ejercicio**, tus **récords** y si llegas a tus días de entreno de la semana. También vale para correr, bici o natación (minutos y km), y se lo puedes contar a JARVIS: «he hecho 4 series de 8 de press banca con 60 kilos». |
 | ✎ **Notas rápidas** | Ideas y listas que se guardan solas y se sincronizan, también con textos largos. |
 | 💶 **Gastos** | Arrastra el Excel de movimientos de tu banco **a cualquier parte de Orbit** y se importa solo. Mira en qué se te va el dinero, pon un presupuesto y haz una foto a un ticket para que JARVIS lo apunte. |
 | ↻ **Suscripciones** | Orbit encuentra solo lo que te cobran cada mes o cada año, te **avisa antes de cada cobro** (tú eliges cuándo) y tiene un botón **«Darme de baja»** que te lleva a la página para cancelarla. Si te das de baja, te dice cuánto te ahorras. |
@@ -52,6 +53,10 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
 | 🔎 **Búsqueda** | Pulsa `Ctrl K` y encuentra cualquier tarea, nota, gasto o viaje. |
 | 💾 **Copia de seguridad** | Descarga un archivo con todos tus datos cuando quieras; Orbit te lo recuerda una vez al mes. |
 
+<p align="center">
+  <img src="capturas/gimnasio.png" alt="Gimnasio: días entrenados, racha, gráfica de progreso y rutinas" width="440">
+  <img src="capturas/gimnasio-entreno.png" alt="Entreno en marcha: series con repeticiones y kilos, marcadas al hacerlas" width="440">
+</p>
 <p align="center">
   <img src="capturas/compra.png" alt="Lista de la compra ordenada por pasillos" width="440">
   <img src="capturas/suscripciones.png" alt="Suscripciones con aviso antes del cobro y botón para darse de baja" width="440">
@@ -87,6 +92,7 @@ Todo se sincroniza entre tus dispositivos si inicias sesión con Google, y funci
   <img src="capturas/movil.png" alt="Orbit en el móvil" width="260">
   <img src="capturas/movil-expediente.png" alt="Expediente en el móvil" width="260">
   <img src="capturas/movil-compra.png" alt="Lista de la compra en el móvil" width="260">
+  <img src="capturas/movil-gimnasio.png" alt="Gimnasio en el móvil" width="260">
   <img src="capturas/movil-menu.png" alt="Menú «Más» del móvil con las secciones agrupadas" width="260">
 </p>
 <p align="center">
