@@ -21,7 +21,27 @@
 
 ---
 
-## Novedades de la versión 1.1.0
+## Novedades de Orbit 2.0
+
+- 🪐 **Diseño completamente nuevo**: paneles de cristal que flotan sobre un fondo con órbitas suaves, menú en una barra flotante arriba y una **órbita del día** en Inicio con tus clases, eventos y tareas con hora, y un punto que marca la hora actual.
+- 🎨 **Cinco estilos** en *Ajustes → Apariencia*: **Crystal** (claro, azul hielo, el de siempre), **Eclipse** (oscuro, azul y violeta), **Aurora** (degradados vivos), **Pure** (sin color, para concentrarte) y **Gravity** (espacio y profundidad). Cada uno con modo claro y oscuro, y con **intensidad de efectos** (completa, suave o mínima) para equipos más lentos.
+- 🤖 **JARVIS con identidad propia**: un planeta con anillos que lanza ondas mientras te escucha, hace girar sus órbitas mientras piensa y enseña en grande lo que vas diciendo.
+- ✨ Animaciones suaves al cambiar de sección, abrir ventanas y marcar tareas y hábitos (se apagan solas si tu sistema pide menos movimiento, o desde *Animaciones suaves*).
+- Todo lo demás funciona exactamente igual: mismas secciones, mismos datos, mismos ajustes.
+
+<p align="center">
+  <img src="capturas/estilo-eclipse.png" alt="Orbit con el estilo Eclipse" width="440">
+  <img src="capturas/estilo-gravity.png" alt="Orbit con el estilo Gravity" width="440">
+</p>
+<p align="center">
+  <img src="capturas/estilo-aurora.png" alt="Orbit con el estilo Aurora" width="440">
+  <img src="capturas/estilo-pure.png" alt="Orbit con el estilo Pure" width="440">
+</p>
+<p align="center">
+  <img src="capturas/apariencia.png" alt="Ajustes → Apariencia: elegir estilo e intensidad de efectos" width="900">
+</p>
+
+### En la 1.1
 
 - ⚙️ **Ajustes ordenados por temas**: Cuenta y sincronización, Apariencia y menú, JARVIS, Avisos, Copia de seguridad, Avanzado y Acerca de. Con un **buscador** para encontrar cualquier ajuste («voz», «copia», «menú»…), en el PC y en el móvil.
 - 🏋️ **Gimnasio y deporte**: rutinas, series con kilos, gráfica de progreso, récords y JARVIS apunta tus entrenos.
@@ -37,7 +57,7 @@ Todo se sincroniza al momento entre tus dispositivos si inicias sesión con Goog
 
 | | |
 |---|---|
-| 🏠 **Inicio** | Resumen del día preparado por JARVIS, agenda, tiempo, hábitos, tu próxima clase, aviso de cumpleaños cercanos y tu puntuación de «día perfecto». **Ordena u oculta las tarjetas a tu gusto.** En modo claro u oscuro, y adaptado al móvil. |
+| 🏠 **Inicio** | Resumen del día preparado por JARVIS, agenda, tiempo, hábitos, tu próxima clase, aviso de cumpleaños cercanos y tu puntuación de «día perfecto». **Ordena u oculta las tarjetas a tu gusto.** En cinco estilos, en modo claro u oscuro, y adaptado al móvil. |
 | 🪟 **Widget de escritorio** | Tus tareas siempre a mano en Windows, en tamaño grande (con música), compacto o como una píldora flotante. |
 | ✅ **Tareas y calendario** | Añade tareas escribiendo o dictando, con recordatorios y avisos en el móvil. |
 | 🎂 **Cumpleaños** | Apunta los cumpleaños de tu gente, Orbit te avisa dos semanas antes y JARVIS te da ideas de regalo según tu presupuesto. |
@@ -55,7 +75,7 @@ Todo se sincroniza al momento entre tus dispositivos si inicias sesión con Goog
 | ⭐ **Expediente** | Tus notas y tu media ponderada por créditos. Pon el peso de cada parte (parcial, prácticas…) y Orbit te dice **qué nota necesitas** para aprobar o llegar a tu objetivo. |
 | 🎧 **Música** | Ruido blanco, rosa y marrón, lluvia, olas o chimenea para concentrarte, y tus playlists de Spotify a mano. |
 | 🤖 **JARVIS** | Chatea con tus datos («¿cuánto he gastado este mes en comida?»), dale órdenes por voz y deja que te recuerde cosas. En el PC, activa **«Oye JARVIS»** y háblale sin tocar nada: ves en pantalla lo que vas diciendo y te contesta en voz alta. Si se acaban las consultas gratis de un modelo de Gemini, usa otro sin que hagas nada. |
-| 🧭 **Tu menú** | Ordena el menú de la izquierda, oculta lo que no uses y junta secciones en un solo botón con pestañas arriba (por ejemplo **Universidad, Expediente, Planificador y Estudiar**). Vale también para el «Más» del móvil. |
+| 🧭 **Tu menú** | Ordena el menú de arriba, oculta lo que no uses y junta secciones en un solo botón con pestañas arriba (por ejemplo **Universidad, Expediente, Planificador y Estudiar**). Vale también para el «Más» del móvil. |
 | 🔎 **Búsqueda** | Pulsa `Ctrl K` y encuentra cualquier tarea, nota, gasto o viaje. |
 | ⚙️ **Ajustes ordenados** | Todos los ajustes agrupados por temas (cuenta, apariencia y menú, JARVIS, avisos, copia, avanzado) y un buscador para encontrar cualquiera al momento. |
 | 💾 **Copia de seguridad** | Descarga un archivo con todos tus datos cuando quieras; Orbit te lo recuerda una vez al mes. |
@@ -105,6 +125,7 @@ Todo se sincroniza al momento entre tus dispositivos si inicias sesión con Goog
   <img src="capturas/movil-gimnasio.png" alt="Gimnasio en el móvil" width="260">
   <img src="capturas/movil-menu.png" alt="Menú «Más» del móvil con las secciones agrupadas" width="260">
   <img src="capturas/movil-ajustes.png" alt="Ajustes en el móvil, con los temas arriba" width="260">
+  <img src="capturas/movil-jarvis.png" alt="JARVIS escuchando en el móvil" width="260">
 </p>
 <p align="center">
   <img src="capturas/widget.png" alt="Widget flotante de escritorio en tamaño grande, compacto y píldora" width="900">
