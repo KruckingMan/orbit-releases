@@ -26,6 +26,8 @@
 - 🪐 **Diseño completamente nuevo**: paneles de cristal que flotan sobre un fondo con órbitas suaves, menú en una barra flotante arriba y una **órbita del día** en Inicio con tus clases, eventos y tareas con hora, y un punto que marca la hora actual.
 - 🎨 **Cinco estilos** en *Ajustes → Apariencia*: **Crystal** (claro, azul hielo, el de siempre), **Eclipse** (oscuro, azul y violeta), **Aurora** (degradados vivos), **Pure** (sin color, para concentrarte) y **Gravity** (espacio y profundidad). Cada uno con modo claro y oscuro, y con **intensidad de efectos** (completa, suave o mínima) para equipos más lentos.
 - 🤖 **JARVIS con identidad propia**: un planeta con anillos que lanza ondas mientras te escucha, hace girar sus órbitas mientras piensa y enseña en grande lo que vas diciendo.
+- ⚡ **JARVIS mucho más rápido por voz**: escucha tu audio y responde en un solo paso, piensa lo justo cuando le hablas y empieza a hablar en cuanto tiene la primera frase.
+- 🗣️ **Voz local en el PC**: JARVIS habla con **Piper**, una voz neuronal de código abierto que funciona dentro de tu ordenador: natural, instantánea y sin límite diario (la primera vez descarga unos 90 MB).
 - ✨ Animaciones suaves al cambiar de sección, abrir ventanas y marcar tareas y hábitos (se apagan solas si tu sistema pide menos movimiento, o desde *Animaciones suaves*).
 - Todo lo demás funciona exactamente igual: mismas secciones, mismos datos, mismos ajustes.
 
@@ -74,7 +76,7 @@ Todo se sincroniza al momento entre tus dispositivos si inicias sesión con Goog
 | 🗓️ **Horario de clases** | Orbit reconoce tus clases en el calendario que ya importaste (de la web de horarios de tu universidad) y te enseña tu semana y la próxima clase. Sin apuntarlo dos veces y sin llenarte las tareas de clases. |
 | ⭐ **Expediente** | Tus notas y tu media ponderada por créditos. Pon el peso de cada parte (parcial, prácticas…) y Orbit te dice **qué nota necesitas** para aprobar o llegar a tu objetivo. |
 | 🎧 **Música** | Ruido blanco, rosa y marrón, lluvia, olas o chimenea para concentrarte, y tus playlists de Spotify a mano. |
-| 🤖 **JARVIS** | Chatea con tus datos («¿cuánto he gastado este mes en comida?»), dale órdenes por voz y deja que te recuerde cosas. En el PC, activa **«Oye JARVIS»** y háblale sin tocar nada: ves en pantalla lo que vas diciendo y te contesta en voz alta. Si se acaban las consultas gratis de un modelo de Gemini, usa otro sin que hagas nada. |
+| 🤖 **JARVIS** | Chatea con tus datos («¿cuánto he gastado este mes en comida?»), dale órdenes por voz y deja que te recuerde cosas. En el PC, activa **«Oye JARVIS»** y háblale sin tocar nada: ves en pantalla lo que vas diciendo y te contesta en voz alta, en un solo paso. En el PC habla con la **voz local Piper** (natural, instantánea y sin límite); también puedes elegir la voz de Gemini o la del sistema. Si se acaban las consultas gratis de un modelo de Gemini, usa otro sin que hagas nada. |
 | 🧭 **Tu menú** | Ordena el menú de arriba, oculta lo que no uses y junta secciones en un solo botón con pestañas arriba (por ejemplo **Universidad, Expediente, Planificador y Estudiar**). Vale también para el «Más» del móvil. |
 | 🔎 **Búsqueda** | Pulsa `Ctrl K` y encuentra cualquier tarea, nota, gasto o viaje. |
 | ⚙️ **Ajustes ordenados** | Todos los ajustes agrupados por temas (cuenta, apariencia y menú, JARVIS, avisos, copia, avanzado) y un buscador para encontrar cualquiera al momento. |
@@ -156,7 +158,7 @@ JARVIS usa la inteligencia artificial Gemini de Google. Para activarlo necesitas
 - Tus datos se guardan **en tu dispositivo**. Si inicias sesión con Google, se copian a tu espacio privado en la nube (Firebase) para tenerlos en el móvil y en el PC. Nadie más puede leerlos.
 - Puedes **borrar tus datos de la nube** cuando quieras desde *Ajustes*.
 - Tu clave de Gemini se queda en tu dispositivo; las preguntas a JARVIS van directamente de tu dispositivo a Google.
-- «Oye JARVIS» escucha **dentro de tu PC, sin internet**: solo lo que dices después de «Oye JARVIS» se manda a JARVIS.
+- «Oye JARVIS» escucha **dentro de tu PC, sin internet**: solo se manda a JARVIS la frase en la que dices «Oye JARVIS» y lo que le pides.
 - La lista de la compra solo sale de tu dispositivo si la compartes: entonces se guarda en el servidor de Orbit y la ve quien tenga el enlace.
 - Orbit no tiene anuncios ni vende datos.
 
@@ -170,6 +172,7 @@ Abre una [incidencia en este repositorio](https://github.com/KruckingMan/orbit-r
 
 - El motor de ruido blanco, rosa y marrón de la sección Música está basado en **[Rumor](https://github.com/YusteMa/rumor)** de YusteMa (licencia MIT).
 - «Oye JARVIS» usa **[vosk-browser](https://github.com/ccoreilly/vosk-browser)** y el modelo pequeño en español de **[Vosk](https://alphacephei.com/vosk/)** (licencia Apache-2.0).
+- La voz local de JARVIS usa **[Piper](https://github.com/rhasspy/piper)** (MIT) con la voz española *davefx* de [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices), **[ONNX Runtime Web](https://github.com/microsoft/onnxruntime)** (MIT) y **[piper-wasm](https://github.com/diffusion-studio/piper-wasm)** (MIT), con la pronunciación de [eSpeak NG](https://github.com/espeak-ng/espeak-ng) (GPL-3.0, se descarga aparte). Idea tomada de [piper-tts-web](https://github.com/Mintplex-Labs/piper-tts-web) (MIT).
 - Hecho con Electron, Firebase, SheetJS y Cloudflare Workers.
 
 ---
