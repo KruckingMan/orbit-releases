@@ -30,6 +30,9 @@
 - 🧠 **Cerebro nuevo**: el chat escrito usa **Gemini 4 Hydrogen**, el modelo más reciente de Google, más rápido que el anterior.
 - 🗣️ **Voz local opcional**: en el PC puedes elegir **Piper**, una voz de código abierto que funciona dentro de tu ordenador, sin límite diario.
 - ✨ Animaciones suaves al cambiar de sección, abrir ventanas y marcar tareas y hábitos (se apagan solas si tu sistema pide menos movimiento, o desde *Animaciones suaves*).
+- 📝 **Notas más seguras**: si escribes la misma nota en el móvil y en el PC a la vez, ya no se pierde ningún texto (si no se pueden juntar, guarda una «(copia)»), y lo que llega del otro dispositivo mientras escribes ya no se borra.
+- 🧭 **Primeros pasos más sencillos**: «Saltar» cierra la bienvenida y el tour de una vez, e Inicio te propone **añadir tu primera tarea** antes que la clave de JARVIS (que es opcional).
+- 🪐 La **órbita del día** ya no amontona los nombres: si varias cosas caen a la misma hora se juntan en un punto («+1») y cada nombre busca un hueco libre.
 - Todo lo demás funciona exactamente igual: mismas secciones, mismos datos, mismos ajustes.
 
 <p align="center">
