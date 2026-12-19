@@ -21,6 +21,11 @@
 
 ---
 
+## En pruebas
+
+- **Widget de tareas para Android y iPhone.** Muestra el total pendiente, las tres primeras tareas y la fecha de la copia. Desde Tareas → Widget de pantalla de inicio se copia la lista para pegarla en Orbit · Tareas (Android) o Scriptable (iPhone). Se actualiza a mano.
+- **Chat de texto con [OpenJarvis](https://github.com/open-jarvis/OpenJarvis).** En Ajustes → JARVIS puedes elegir un servidor local en el mismo dispositivo para consultar hasta 60 tareas pendientes. Gemini sigue a cargo de las acciones, la voz, las fotos y los resúmenes.
+
 ## Novedades de Orbit 2.0
 
 - 🪐 **Diseño completamente nuevo**: paneles de cristal que flotan sobre un fondo con órbitas suaves, menú en una barra flotante arriba y una **órbita del día** en Inicio con tus clases, eventos y tareas con hora, y un punto que marca la hora actual.
