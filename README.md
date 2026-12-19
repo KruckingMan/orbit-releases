@@ -24,7 +24,7 @@
 ## En pruebas
 
 - **Widget de tareas para Android y iPhone.** Muestra el total pendiente, las tres primeras tareas y la fecha de la copia. Desde Tareas → Widget de pantalla de inicio se copia la lista para pegarla en Orbit · Tareas (Android) o Scriptable (iPhone). Se actualiza a mano.
-- **Elige el cerebro de JARVIS.** La primera vez puedes **usar Gemini** con tu clave (hace todo) o **instalar una IA local** con [Ollama](https://ollama.com), privada y sin clave: Orbit te guía, comprueba si está instalada y descarga el modelo que elijas. La IA local funciona en el programa de PC y de momento solo responde por escrito sobre tus tareas. [OpenJarvis](https://github.com/open-jarvis/OpenJarvis) queda como opción avanzada en Ajustes → JARVIS.
+- **Elige el cerebro de JARVIS.** La primera vez puedes **usar Gemini** con tu clave (hace todo) o **instalar una IA local** con [Ollama](https://ollama.com), privada y sin clave: Orbit te guía, comprueba si está instalada y descarga el modelo que elijas. La IA local funciona en el programa de PC y responde sobre tus tareas, por escrito o por voz con «Oye JARVIS» (el PC escribe lo que dices, sin internet, y la IA local contesta en voz alta). [OpenJarvis](https://github.com/open-jarvis/OpenJarvis) queda como opción avanzada en Ajustes → JARVIS.
 
 ## Novedades de Orbit 2.0
 
