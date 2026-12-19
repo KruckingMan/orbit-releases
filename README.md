@@ -23,6 +23,7 @@
 
 ## En pruebas
 
+- **Varias cuentas de Google.** En el PC, *Ajustes → Cuenta → Añadir otra cuenta* conecta más cuentas (por ejemplo la personal y la de la universidad). Orbit junta en tu calendario los eventos de todas, también de los otros calendarios que tengas marcados en cada una, y JARVIS lee el correo de todas a la vez y te dice de qué cuenta es cada correo. Las cuentas extra son solo de lectura y en cada una eliges si quieres Gmail, calendario o ambos.
 - **Widget de tareas para Android y iPhone.** Muestra el total pendiente, las tres primeras tareas y la fecha de la copia. Desde Tareas → Widget de pantalla de inicio se copia la lista para pegarla en Orbit · Tareas (Android) o Scriptable (iPhone). Se actualiza a mano.
 - **Elige el cerebro de JARVIS.** La primera vez puedes **usar Gemini** con tu clave (hace todo) o **instalar una IA local** con [Ollama](https://ollama.com), privada y sin clave: Orbit te guía, comprueba si está instalada y descarga el modelo que elijas. La IA local funciona en el programa de PC y responde sobre tus tareas, por escrito o por voz con «Oye JARVIS» (el PC escribe lo que dices, sin internet, y la IA local contesta en voz alta). [OpenJarvis](https://github.com/open-jarvis/OpenJarvis) queda como opción avanzada en Ajustes → JARVIS.
 
@@ -70,7 +71,7 @@ Todo se sincroniza al momento entre tus dispositivos si inicias sesión con Goog
 |---|---|
 | 🏠 **Inicio** | Resumen del día preparado por JARVIS, agenda, tiempo, hábitos, tu próxima clase, aviso de cumpleaños cercanos y tu puntuación de «día perfecto». **Ordena u oculta las tarjetas a tu gusto.** En cinco estilos, en modo claro u oscuro, y adaptado al móvil. |
 | 🪟 **Widget de escritorio** | Tus tareas siempre a mano en Windows, en tamaño grande (con música), compacto o como una píldora flotante. |
-| ✅ **Tareas y calendario** | Añade tareas escribiendo o dictando, con recordatorios y avisos en el móvil. |
+| ✅ **Tareas y calendario** | Añade tareas escribiendo o dictando, con recordatorios y avisos en el móvil. En el PC, trae los eventos de **todas tus cuentas de Google** y de todos tus calendarios a un solo calendario. |
 | 🎂 **Cumpleaños** | Apunta los cumpleaños de tu gente, Orbit te avisa dos semanas antes y JARVIS te da ideas de regalo según tu presupuesto. |
 | 🔥 **Hábitos** | Marca cada día lo que has hecho y mantén tus rachas. |
 | 🏋️ **Gimnasio y deporte** | Crea tus rutinas (Pierna, Empuje…), pulsa Empezar y marca cada serie con sus repeticiones y kilos; Orbit te propone el peso de la última vez. Mira la **gráfica de cada ejercicio**, tus **récords** y si llegas a tus días de entreno de la semana. También vale para correr, bici o natación (minutos y km), y se lo puedes contar a JARVIS: «he hecho 4 series de 8 de press banca con 60 kilos». |
@@ -123,6 +124,9 @@ Todo se sincroniza al momento entre tus dispositivos si inicias sesión con Goog
   <img src="capturas/ajustes.png" alt="Ajustes ordenados por temas, con buscador" width="900">
 </p>
 <p align="center">
+  <img src="capturas/cuentas-google.png" alt="Varias cuentas de Google: correo y calendarios de todas juntos" width="900">
+</p>
+<p align="center">
   <img src="capturas/menu.png" alt="Tu menú: ordenar, ocultar y juntar secciones con pestañas" width="440">
   <img src="capturas/expediente.png" alt="Universidad, Expediente, Planificador y Estudiar juntos, con pestañas arriba" width="440">
 </p>
@@ -166,6 +170,7 @@ JARVIS usa la inteligencia artificial Gemini de Google. Para activarlo necesitas
 
 - Tus datos se guardan **en tu dispositivo**. Si inicias sesión con Google, se copian a tu espacio privado en la nube (Firebase) para tenerlos en el móvil y en el PC. Nadie más puede leerlos.
 - Puedes **borrar tus datos de la nube** cuando quieras desde *Ajustes*.
+- Las cuentas de Google que conectas en el PC se guardan **cifradas en tu PC**; las cuentas extra solo se leen (correo y calendario), nunca se envía, borra ni cambia nada.
 - Tu clave de Gemini se queda en tu dispositivo; las preguntas a JARVIS van directamente de tu dispositivo a Google.
 - «Oye JARVIS» escucha **dentro de tu PC, sin internet**: solo se manda a JARVIS desde la frase en la que dices «Oye JARVIS» hasta que acaba la conversación.
 - La lista de la compra solo sale de tu dispositivo si la compartes: entonces se guarda en el servidor de Orbit y la ve quien tenga el enlace.
