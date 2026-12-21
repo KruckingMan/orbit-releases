@@ -27,6 +27,26 @@
 - **Widget de tareas para Android y iPhone.** Muestra el total pendiente, las tres primeras tareas y la fecha de la copia. Desde Tareas → Widget de pantalla de inicio se copia la lista para pegarla en Orbit · Tareas (Android) o Scriptable (iPhone). Se actualiza a mano.
 - **Elige el cerebro de JARVIS.** La primera vez puedes **usar Gemini** con tu clave (hace todo) o **instalar una IA local** con [Ollama](https://ollama.com), privada y sin clave: Orbit te guía, comprueba si está instalada y descarga el modelo que elijas. La IA local funciona en el programa de PC y responde sobre tus tareas y tu correo de Gmail (sin pasar por Gemini), por escrito o por voz con «Oye JARVIS» (el PC escribe lo que dices, sin internet, y la IA local contesta en voz alta). [OpenJarvis](https://github.com/open-jarvis/OpenJarvis) queda como opción avanzada en Ajustes → JARVIS.
 
+## Novedades de Orbit 2.1
+
+- ✅ **Tareas que entienden lo que escribes**: «entregar la práctica el viernes a las 18», «regar las plantas cada lunes» o «sacar la pizza en 20 minutos». Orbit te enseña la fecha antes de guardar y, si hay hora, te avisa.
+- 🗂️ **Tareas por días**: atrasadas, hoy, mañana, próximos 7 días, más adelante y sin fecha. Las hechas se pliegan abajo, y las atrasadas pasan a hoy con un toque.
+- ↻ **Tareas que se repiten**: cada día, de lunes a viernes, cada semana o cada mes.
+- ↩️ **Deshacer** al borrar una tarea o un evento.
+- 📅 **Calendario más completo**: tus tareas con fecha salen junto a los eventos, cada tipo con su color, y los eventos se pueden editar. En el móvil, puntos de color enseñan qué días tienes algo.
+- 🤖 **JARVIS mueve tareas** y sus «recuérdame…» con hora ahora avisan de verdad.
+- 📶 **Con mala cobertura** Orbit abre la copia guardada en vez de quedarse esperando.
+- ❔ **Ayuda nueva** con respuestas que te llevan al sitio exacto.
+
+<p align="center">
+  <img src="capturas/tareas.png" alt="Tareas agrupadas por día, con la fecha que Orbit entiende al escribir" width="440">
+  <img src="capturas/calendario.png" alt="Calendario con eventos, clases y tareas, cada tipo con su color" width="440">
+</p>
+<p align="center">
+  <img src="capturas/movil-tareas.png" alt="Tareas en el móvil" width="260">
+  <img src="capturas/movil-calendario.png" alt="Calendario en el móvil con puntos de color" width="260">
+</p>
+
 ## Novedades de Orbit 2.0
 
 - 🪐 **Diseño completamente nuevo**: paneles de cristal que flotan sobre un fondo con órbitas suaves, menú en una barra flotante arriba y una **órbita del día** en Inicio con tus clases, eventos y tareas con hora, y un punto que marca la hora actual.
@@ -74,7 +94,7 @@ Todo se sincroniza al momento entre tus dispositivos si inicias sesión con Goog
 |---|---|
 | 🏠 **Inicio** | Resumen del día preparado por JARVIS, agenda, tiempo, hábitos, tu próxima clase, aviso de cumpleaños cercanos y tu puntuación de «día perfecto». **Ordena u oculta las tarjetas a tu gusto.** En cinco estilos, en modo claro u oscuro, y adaptado al móvil. |
 | 🪟 **Widget de escritorio** | Tus tareas siempre a mano en Windows, en tamaño grande (con música), compacto o como una píldora flotante. |
-| ✅ **Tareas y calendario** | Añade tareas escribiendo o dictando, con recordatorios y avisos en el móvil. En el PC, trae los eventos de **todas tus cuentas de Google** y de todos tus calendarios a un solo calendario. |
+| ✅ **Tareas y calendario** | Añade tareas escribiendo o dictando («pagar la luz mañana a las 10»), con repetición, recordatorios y avisos en el móvil. Las ves por días y también en el calendario. En el PC, trae los eventos de **todas tus cuentas de Google** y de todos tus calendarios a un solo calendario. |
 | 🎂 **Cumpleaños** | Apunta los cumpleaños de tu gente, Orbit te avisa dos semanas antes y JARVIS te da ideas de regalo según tu presupuesto. |
 | 🔥 **Hábitos** | Marca cada día lo que has hecho y mantén tus rachas. |
 | 🏋️ **Gimnasio y deporte** | Crea tus rutinas (Pierna, Empuje…), pulsa Empezar y marca cada serie con sus repeticiones y kilos; Orbit te propone el peso de la última vez. Mira la **gráfica de cada ejercicio**, tus **récords** y si llegas a tus días de entreno de la semana. También vale para correr, bici o natación (minutos y km), y se lo puedes contar a JARVIS: «he hecho 4 series de 8 de press banca con 60 kilos». |
