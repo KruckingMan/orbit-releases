@@ -27,6 +27,20 @@
 - **Widget de tareas para Android y iPhone.** Muestra el total pendiente, las tres primeras tareas y la fecha de la copia. Desde Tareas → Widget de pantalla de inicio se copia la lista para pegarla en Orbit · Tareas (Android) o Scriptable (iPhone). Se actualiza a mano.
 - **Elige el cerebro de JARVIS.** La primera vez puedes **usar Gemini** con tu clave (hace todo) o **instalar una IA local** con [Ollama](https://ollama.com), privada y sin clave: Orbit te guía, comprueba si está instalada y descarga el modelo que elijas. La IA local funciona en el programa de PC y responde sobre tus tareas y tu correo de Gmail (sin pasar por Gemini), por escrito o por voz con «Oye JARVIS» (el PC escribe lo que dices, sin internet, y la IA local contesta en voz alta). [OpenJarvis](https://github.com/open-jarvis/OpenJarvis) queda como opción avanzada en Ajustes → JARVIS.
 
+## Novedades de Orbit 2.4
+
+- 🕰️ **Máquina del tiempo**: en Inicio, arrastra la línea del tiempo y **los planetas de tu órbita se mueven hasta ese día**. Hacia delante ves cómo estarás si sigues igual: dinero en la cuenta, media, huchas, horas de estudio y entrenos. Hacia atrás, qué hiciste un día cualquiera.
+- 🔀 **«¿Y si…?»**: escribe «me voy a Roma por 400 €», «saco un 5 en Cálculo» o «gasto un 30 % menos en comida» y verás **los dos caminos a la vez**, con lo que cambia en cada uno. Se pueden juntar varios. También se lo puedes preguntar a JARVIS.
+- 🧮 Son **estimaciones** a partir de tus propios datos, calculadas en tu dispositivo y con su margen a la vista. La bolsa no se predice: solo ves un caso bueno y uno malo.
+
+<p align="center">
+  <img src="capturas/maquina-del-tiempo.png" alt="Máquina del tiempo: la órbita dentro de unos meses, con y sin un viaje a Roma" width="900">
+</p>
+<p align="center">
+  <img src="capturas/maquina-pasado.png" alt="Volver a un día pasado: tareas, entreno y hábitos de ese día" width="600">
+  <img src="capturas/movil-maquina.png" alt="La Máquina del tiempo en el móvil" width="200">
+</p>
+
 ## Novedades de Orbit 2.3
 
 - 🔮 **JARVIS se adelanta**: en Inicio cruza tus exámenes, entregas, huecos libres, gimnasio y gastos y te propone algo concreto: «El jueves tienes examen de Cálculo y solo has estudiado 2 h. ¿Te reservo mañana de 17:00 a 19:00?». Lo aceptas **con un toque**. Si quieres, te llega también como aviso, uno al día como mucho.
@@ -119,6 +133,7 @@ Todo se sincroniza al momento entre tus dispositivos si inicias sesión con Goog
 | | |
 |---|---|
 | 🏠 **Inicio** | Resumen del día preparado por JARVIS, agenda, tiempo, hábitos, tu próxima clase, aviso de cumpleaños cercanos y tu puntuación de «día perfecto». **Ordena u oculta las tarjetas a tu gusto.** En cinco estilos, en modo claro u oscuro, y adaptado al móvil. |
+| 🕰️ **Máquina del tiempo** | Mira cómo estarás dentro de unos meses si sigues igual, prueba un «¿y si…?» y vuelve a cualquier día pasado. |
 | 🪟 **Widget de escritorio** | Tus tareas siempre a mano en Windows, en tamaño grande (con música), compacto o como una píldora flotante. |
 | ✅ **Tareas y calendario** | Añade tareas escribiendo o dictando («pagar la luz mañana a las 10»), con repetición, recordatorios y avisos en el móvil. Las ves por días y también en el calendario. En el PC, trae los eventos de **todas tus cuentas de Google** y de todos tus calendarios a un solo calendario. |
 | 🎂 **Cumpleaños** | Apunta los cumpleaños de tu gente, Orbit te avisa dos semanas antes y JARVIS te da ideas de regalo según tu presupuesto. |
@@ -223,7 +238,7 @@ JARVIS usa la inteligencia artificial Gemini de Google. Para activarlo necesitas
 - Tu clave de Gemini se queda en tu dispositivo; las preguntas a JARVIS van directamente de tu dispositivo a Google.
 - «Oye JARVIS» escucha **dentro de tu PC, sin internet**: solo se manda a JARVIS desde la frase en la que dices «Oye JARVIS» hasta que acaba la conversación.
 - La lista de la compra solo sale de tu dispositivo si la compartes: entonces se guarda en el servidor de Orbit y la ve quien tenga el enlace.
-- Los consejos de JARVIS y «Organízame la semana» se calculan **en tu dispositivo**.
+- Los consejos de JARVIS, «Organízame la semana» y la Máquina del tiempo se calculan **en tu dispositivo**. Solo si escribes un «¿y si…?» que Orbit no entiende y tienes clave de Gemini, se le manda esa frase con los nombres de tus asignaturas y huchas.
 - Lo que compartes desde Android se queda en tu móvil. Con el atajo del iPhone pasa por el servidor de Orbit hasta que lo conviertes o lo descartas (**7 días como mucho**). Las fotos solo van a Gemini cuando tú eliges qué hacer con ellas.
 - Tus carpetas de apuntes se leen **dentro de tu PC** y no se suben ni se sincronizan. Al preguntar, a Gemini solo van los trozos que encajan con la pregunta o el archivo que le pidas leer (con la IA local, a ningún sitio).
 - El conector de Claude está **apagado hasta que lo enciendes**. Lo que Claude consulte se envía a Anthropic.
