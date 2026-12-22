@@ -232,19 +232,21 @@ JARVIS usa la inteligencia artificial Gemini de Google. Para activarlo necesitas
 
 ## Privacidad
 
-- Tus datos se guardan **en tu dispositivo**. Si inicias sesión con Google, se copian a tu espacio privado en la nube (Firebase) para tenerlos en el móvil y en el PC. Nadie más puede leerlos.
-- Puedes **borrar tus datos de la nube** cuando quieras desde *Ajustes*.
+- Tus datos se guardan **en tu dispositivo**. Si inicias sesión con Google, se copian a tu espacio privado en la nube (Firebase) para tenerlos en el móvil y en el PC. Solo tu cuenta puede abrirlos desde Orbit.
+- Puedes **borrar tu cuenta y tus datos de la nube** cuando quieras desde *Ajustes → Cuenta*, y **vaciar este dispositivo** (para un ordenador compartido) desde *Ajustes → Copia de seguridad*.
 - Las cuentas de Google que conectas en el PC se guardan **cifradas en tu PC**; las cuentas extra solo se leen (correo y calendario), nunca se envía, borra ni cambia nada.
 - Tu clave de Gemini se queda en tu dispositivo; las preguntas a JARVIS van directamente de tu dispositivo a Google.
 - «Oye JARVIS» escucha **dentro de tu PC, sin internet**: solo se manda a JARVIS desde la frase en la que dices «Oye JARVIS» hasta que acaba la conversación.
-- La lista de la compra solo sale de tu dispositivo si la compartes: entonces se guarda en el servidor de Orbit y la ve quien tenga el enlace.
+- La lista de la compra solo sale de tu dispositivo si la compartes: entonces se guarda en el servidor de Orbit y la ve quien tenga el enlace. Si nadie la toca en 180 días, se borra sola.
 - Los consejos de JARVIS, «Organízame la semana» y la Máquina del tiempo se calculan **en tu dispositivo**. Solo si escribes un «¿y si…?» que Orbit no entiende y tienes clave de Gemini, se le manda esa frase con los nombres de tus asignaturas y huchas.
 - Lo que compartes desde Android se queda en tu móvil. Con el atajo del iPhone pasa por el servidor de Orbit hasta que lo conviertes o lo descartas (**7 días como mucho**). Las fotos solo van a Gemini cuando tú eliges qué hacer con ellas.
 - Tus carpetas de apuntes se leen **dentro de tu PC** y no se suben ni se sincronizan. Al preguntar, a Gemini solo van los trozos que encajan con la pregunta o el archivo que le pidas leer (con la IA local, a ningún sitio).
 - El conector de Claude está **apagado hasta que lo enciendes**. Lo que Claude consulte se envía a Anthropic.
 - Orbit no tiene anuncios ni vende datos.
 
-Más detalles en la **[política de privacidad](https://orbit.miorbit.workers.dev/privacy.html)**.
+Más detalles en la **[política de privacidad](https://orbit.miorbit.workers.dev/privacy.html)** y las **[condiciones de uso](https://orbit.miorbit.workers.dev/terms.html)**.
+
+¿Has encontrado un fallo de seguridad? Escríbenos al contacto de la política de privacidad en lugar de abrir una incidencia pública.
 
 ## ¿Dudas o ideas?
 
