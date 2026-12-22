@@ -27,6 +27,20 @@
 - **Widget de tareas para Android y iPhone.** Muestra el total pendiente, las tres primeras tareas y la fecha de la copia. Desde Tareas → Widget de pantalla de inicio se copia la lista para pegarla en Orbit · Tareas (Android) o Scriptable (iPhone). Se actualiza a mano.
 - **Elige el cerebro de JARVIS.** La primera vez puedes **usar Gemini** con tu clave (hace todo) o **instalar una IA local** con [Ollama](https://ollama.com), privada y sin clave: Orbit te guía, comprueba si está instalada y descarga el modelo que elijas. La IA local funciona en el programa de PC y responde sobre tus tareas y tu correo de Gmail (sin pasar por Gemini), por escrito o por voz con «Oye JARVIS» (el PC escribe lo que dices, sin internet, y la IA local contesta en voz alta). [OpenJarvis](https://github.com/open-jarvis/OpenJarvis) queda como opción avanzada en Ajustes → JARVIS.
 
+## Novedades de Orbit 2.3
+
+- 🔮 **JARVIS se adelanta**: en Inicio cruza tus exámenes, entregas, huecos libres, gimnasio y gastos y te propone algo concreto: «El jueves tienes examen de Cálculo y solo has estudiado 2 h. ¿Te reservo mañana de 17:00 a 19:00?». Lo aceptas **con un toque**. Si quieres, te llega también como aviso, uno al día como mucho.
+- 🗓️ **«Organízame la semana»**: reparte tus tareas, el estudio y el gimnasio en tus huecos libres. Ves la propuesta antes de guardarla, quitas lo que no te encaje o dejas un día libre. **Si un día falla**, recoloca lo que se quedó sin hacer sin tocar lo demás. No necesita clave de Gemini.
+- 📲 **Comparte con Orbit desde el móvil**: manda una foto, un enlace o un texto desde cualquier app y conviértelo en tarea, gasto o nota. En **Android**, Orbit sale directamente en el menú Compartir; en **iPhone** se hace con un atajo que preparas una vez (*Ajustes → Cuenta → Compartir con Orbit*).
+
+<p align="center">
+  <img src="capturas/semana.png" alt="Tu semana repartida por JARVIS: estudio, gimnasio y tareas en los huecos libres" width="900">
+</p>
+<p align="center">
+  <img src="capturas/movil-semana.png" alt="JARVIS te propone reservar un hueco para estudiar" width="260">
+  <img src="capturas/movil-compartir.png" alt="Convertir en gasto un texto compartido desde otra app" width="260">
+</p>
+
 ## Novedades de Orbit 2.2
 
 En el programa para PC (*Ajustes → JARVIS*):
@@ -209,6 +223,8 @@ JARVIS usa la inteligencia artificial Gemini de Google. Para activarlo necesitas
 - Tu clave de Gemini se queda en tu dispositivo; las preguntas a JARVIS van directamente de tu dispositivo a Google.
 - «Oye JARVIS» escucha **dentro de tu PC, sin internet**: solo se manda a JARVIS desde la frase en la que dices «Oye JARVIS» hasta que acaba la conversación.
 - La lista de la compra solo sale de tu dispositivo si la compartes: entonces se guarda en el servidor de Orbit y la ve quien tenga el enlace.
+- Los consejos de JARVIS y «Organízame la semana» se calculan **en tu dispositivo**.
+- Lo que compartes desde Android se queda en tu móvil. Con el atajo del iPhone pasa por el servidor de Orbit hasta que lo conviertes o lo descartas (**7 días como mucho**). Las fotos solo van a Gemini cuando tú eliges qué hacer con ellas.
 - Tus carpetas de apuntes se leen **dentro de tu PC** y no se suben ni se sincronizan. Al preguntar, a Gemini solo van los trozos que encajan con la pregunta o el archivo que le pidas leer (con la IA local, a ningún sitio).
 - El conector de Claude está **apagado hasta que lo enciendes**. Lo que Claude consulte se envía a Anthropic.
 - Orbit no tiene anuncios ni vende datos.
