@@ -27,6 +27,18 @@
 - **Widget de tareas para Android y iPhone.** Muestra el total pendiente, las tres primeras tareas y la fecha de la copia. Desde Tareas → Widget de pantalla de inicio se copia la lista para pegarla en Orbit · Tareas (Android) o Scriptable (iPhone). Se actualiza a mano.
 - **Elige el cerebro de JARVIS.** La primera vez puedes **usar Gemini** con tu clave (hace todo) o **instalar una IA local** con [Ollama](https://ollama.com), privada y sin clave: Orbit te guía, comprueba si está instalada y descarga el modelo que elijas. La IA local funciona en el programa de PC y responde sobre tus tareas y tu correo de Gmail (sin pasar por Gemini), por escrito o por voz con «Oye JARVIS» (el PC escribe lo que dices, sin internet, y la IA local contesta en voz alta). [OpenJarvis](https://github.com/open-jarvis/OpenJarvis) queda como opción avanzada en Ajustes → JARVIS.
 
+## Novedades de Orbit 2.2
+
+En el programa para PC (*Ajustes → JARVIS*):
+
+- 📚 **JARVIS busca en tus apuntes**: elige la carpeta de la universidad o tu bóveda de Obsidian y pregunta «¿qué dicen mis apuntes sobre la entropía?». Lee PDF, Word, PowerPoint, Markdown y texto, y te dice **de qué archivo y página** sale la respuesta. También funciona con la IA local.
+- 🖥️ **Abre cosas en tu PC**: «abre Word», «abre Descargas», «busca mi currículum». **Siempre te pregunta antes** con una ventana, y no puede borrar, mover ni cambiar nada.
+- 🔌 **Usa Orbit desde Claude**: conecta la app de Claude de tu PC y pídele que vea o cree tus tareas, eventos y notas. No ve tus gastos, tu bolsa ni tu correo.
+
+<p align="center">
+  <img src="capturas/jarvis-pc.png" alt="Ajustes de JARVIS: tus apuntes, abrir cosas en el PC y usar Orbit desde Claude" width="900">
+</p>
+
 ## Novedades de Orbit 2.1
 
 - ✅ **Tareas que entienden lo que escribes**: «entregar la práctica el viernes a las 18», «regar las plantas cada lunes» o «sacar la pizza en 20 minutos». Orbit te enseña la fecha antes de guardar y, si hay hora, te avisa.
@@ -197,6 +209,8 @@ JARVIS usa la inteligencia artificial Gemini de Google. Para activarlo necesitas
 - Tu clave de Gemini se queda en tu dispositivo; las preguntas a JARVIS van directamente de tu dispositivo a Google.
 - «Oye JARVIS» escucha **dentro de tu PC, sin internet**: solo se manda a JARVIS desde la frase en la que dices «Oye JARVIS» hasta que acaba la conversación.
 - La lista de la compra solo sale de tu dispositivo si la compartes: entonces se guarda en el servidor de Orbit y la ve quien tenga el enlace.
+- Tus carpetas de apuntes se leen **dentro de tu PC** y no se suben ni se sincronizan. Al preguntar, a Gemini solo van los trozos que encajan con la pregunta o el archivo que le pidas leer (con la IA local, a ningún sitio).
+- El conector de Claude está **apagado hasta que lo enciendes**. Lo que Claude consulte se envía a Anthropic.
 - Orbit no tiene anuncios ni vende datos.
 
 Más detalles en la **[política de privacidad](https://orbit.miorbit.workers.dev/privacy.html)**.
@@ -211,6 +225,7 @@ Abre una [incidencia en este repositorio](https://github.com/KruckingMan/orbit-r
 - «Oye JARVIS» usa **[vosk-browser](https://github.com/ccoreilly/vosk-browser)** y el modelo pequeño en español de **[Vosk](https://alphacephei.com/vosk/)** (licencia Apache-2.0).
 - La voz local de JARVIS usa **[Piper](https://github.com/rhasspy/piper)** (MIT) con la voz española *davefx* de [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices), **[ONNX Runtime Web](https://github.com/microsoft/onnxruntime)** (MIT) y **[piper-wasm](https://github.com/diffusion-studio/piper-wasm)** (MIT), con la pronunciación de [eSpeak NG](https://github.com/espeak-ng/espeak-ng) (GPL-3.0, se descarga aparte). Idea tomada de [piper-tts-web](https://github.com/Mintplex-Labs/piper-tts-web) (MIT).
 - La voz de mayordomo usa **[VoiceStudio](https://github.com/debpalash/VoiceStudio)** (AGPL-3.0), que el usuario instala aparte: Orbit no incluye su código, solo le pide el audio por su API local en el mismo PC. Su modelo de voz de serie (OmniVoice) es solo para uso no comercial (CC-BY-NC).
+- Los PDF de tus apuntes se leen con **[unpdf](https://github.com/unjs/unpdf)** (MIT) y **[PDF.js](https://github.com/mozilla/pdf.js)** (Apache-2.0).
 - Hecho con Electron, Firebase, SheetJS y Cloudflare Workers.
 
 ---
