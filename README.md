@@ -61,7 +61,7 @@ En el programa para PC (*Ajustes → JARVIS*):
 
 - 📚 **JARVIS busca en tus apuntes**: elige la carpeta de la universidad o tu bóveda de Obsidian y pregunta «¿qué dicen mis apuntes sobre la entropía?». Lee PDF, Word, PowerPoint, Markdown y texto, y te dice **de qué archivo y página** sale la respuesta. También funciona con la IA local.
 - 🖥️ **Abre cosas en tu PC**: «abre Word», «abre Descargas», «busca mi currículum». **Siempre te pregunta antes** con una ventana, y no puede borrar, mover ni cambiar nada.
-- 🔌 **Usa Orbit desde Claude**: conecta la app de Claude de tu PC y pídele que vea o cree tus tareas, eventos y notas. No ve tus gastos, tu bolsa ni tu correo.
+- 🔌 **Usa Orbit desde Claude**: conecta la app de Claude de tu PC **con un botón** (Orbit la abre lista para instalar y te avisa cuando está conectada) y pídele que vea o cree tus tareas, eventos y notas. No ve tus gastos, tu bolsa ni tu correo.
 
 <p align="center">
   <img src="capturas/jarvis-pc.png" alt="Ajustes de JARVIS: tus apuntes, abrir cosas en el PC y usar Orbit desde Claude" width="900">
