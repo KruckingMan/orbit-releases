@@ -27,6 +27,16 @@
 - **Widget de tareas para Android y iPhone.** Muestra el total pendiente, las tres primeras tareas y la fecha de la copia. Desde Tareas → Widget de pantalla de inicio se copia la lista para pegarla en Orbit · Tareas (Android) o Scriptable (iPhone). Se actualiza a mano.
 - **Elige el cerebro de JARVIS.** La primera vez puedes **usar Gemini** con tu clave (hace todo) o **instalar una IA local** con [Ollama](https://ollama.com), privada y sin clave: Orbit te guía, comprueba si está instalada y descarga el modelo que elijas. La IA local funciona en el programa de PC y responde sobre tus tareas y tu correo de Gmail (sin pasar por Gemini), por escrito o por voz con «Oye JARVIS» (el PC escribe lo que dices, sin internet, y la IA local contesta en voz alta). [OpenJarvis](https://github.com/open-jarvis/OpenJarvis) queda como opción avanzada en Ajustes → JARVIS.
 
+## Novedades de Orbit 2.5
+
+- 🔥 **Tus hábitos de un vistazo**: en Inicio, cada hábito enseña sus **últimos 30 días en bolitas**, una por día. Rellena si lo hiciste, vacía si no, y la última es hoy.
+- 🎯 **Objetivos del año**: una lista en Inicio con lo que quieres conseguir este año. Los marcas al cumplirlos, ves cuántos llevas y cada año guarda la suya; también puedes ir apuntando los del que viene.
+
+<p align="center">
+  <img src="capturas/habitos-objetivos.png" alt="Inicio con los últimos 30 días de cada hábito en bolitas y los objetivos del año" width="640">
+  <img src="capturas/movil-habitos-objetivos.png" alt="Las bolitas de los hábitos en el móvil" width="200">
+</p>
+
 ## Novedades de Orbit 2.4
 
 - 🕰️ **Máquina del tiempo**: en Inicio, arrastra la línea del tiempo y **los planetas de tu órbita se mueven hasta ese día**. Hacia delante ves cómo estarás si sigues igual: dinero en la cuenta, media, huchas, horas de estudio y entrenos. Hacia atrás, qué hiciste un día cualquiera.
@@ -132,12 +142,12 @@ Todo se sincroniza al momento entre tus dispositivos si inicias sesión con Goog
 
 | | |
 |---|---|
-| 🏠 **Inicio** | Resumen del día preparado por JARVIS, agenda, tiempo, hábitos, tu próxima clase, aviso de cumpleaños cercanos y tu puntuación de «día perfecto». **Ordena u oculta las tarjetas a tu gusto.** En cinco estilos, en modo claro u oscuro, y adaptado al móvil. |
+| 🏠 **Inicio** | Resumen del día preparado por JARVIS, agenda, tiempo, tus hábitos de los últimos 30 días, los **objetivos del año**, tu próxima clase, aviso de cumpleaños cercanos y tu puntuación de «día perfecto». **Ordena u oculta las tarjetas a tu gusto.** En cinco estilos, en modo claro u oscuro, y adaptado al móvil. |
 | 🕰️ **Máquina del tiempo** | Mira cómo estarás dentro de unos meses si sigues igual, prueba un «¿y si…?» y vuelve a cualquier día pasado. |
 | 🪟 **Widget de escritorio** | Tus tareas siempre a mano en Windows, en tamaño grande (con música), compacto o como una píldora flotante. |
 | ✅ **Tareas y calendario** | Añade tareas escribiendo o dictando («pagar la luz mañana a las 10»), con repetición, recordatorios y avisos en el móvil. Las ves por días y también en el calendario. En el PC, trae los eventos de **todas tus cuentas de Google** y de todos tus calendarios a un solo calendario. |
 | 🎂 **Cumpleaños** | Apunta los cumpleaños de tu gente, Orbit te avisa dos semanas antes y JARVIS te da ideas de regalo según tu presupuesto. |
-| 🔥 **Hábitos** | Marca cada día lo que has hecho y mantén tus rachas. |
+| 🔥 **Hábitos** | Marca cada día lo que has hecho, mantén tus rachas y mira en Inicio tus últimos 30 días. |
 | 🏋️ **Gimnasio y deporte** | Crea tus rutinas (Pierna, Empuje…), pulsa Empezar y marca cada serie con sus repeticiones y kilos; Orbit te propone el peso de la última vez. Mira la **gráfica de cada ejercicio**, tus **récords** y si llegas a tus días de entreno de la semana. También vale para correr, bici o natación (minutos y km), y se lo puedes contar a JARVIS: «he hecho 4 series de 8 de press banca con 60 kilos». |
 | ✎ **Notas rápidas** | Ideas y listas que se guardan solas y se sincronizan, también con textos largos. |
 | 💶 **Gastos** | Arrastra el Excel de movimientos de tu banco **a cualquier parte de Orbit** y se importa solo. Mira en qué se te va el dinero, pon un presupuesto y haz una foto a un ticket para que JARVIS lo apunte. |
