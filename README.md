@@ -31,10 +31,18 @@
 
 - 🔥 **Tus hábitos de un vistazo**: en Inicio, cada hábito enseña sus **últimos 30 días en bolitas**, una por día. Rellena si lo hiciste, vacía si no, y la última es hoy.
 - 🎯 **Objetivos del año**: una lista en Inicio con lo que quieres conseguir este año. Los marcas al cumplirlos, ves cuántos llevas y cada año guarda la suya; también puedes ir apuntando los del que viene.
+- 📷 **Fotos de tus viajes**: en *Viajes → Fotos*, haz un álbum para cada viaje o sitio y añade fotos también a **los países que has visitado**, directamente desde el mapa. Ponles un pie, míralas a pantalla completa o descárgalas. Si has iniciado sesión, las ves en el PC y en el móvil.
 
 <p align="center">
   <img src="capturas/habitos-objetivos.png" alt="Inicio con los últimos 30 días de cada hábito en bolitas y los objetivos del año" width="640">
   <img src="capturas/movil-habitos-objetivos.png" alt="Las bolitas de los hábitos en el móvil" width="200">
+</p>
+<p align="center">
+  <img src="capturas/fotos-viajes.png" alt="Álbumes de fotos de cada viaje y de cada país visitado" width="640">
+  <img src="capturas/movil-fotos.png" alt="Las fotos de un viaje en el móvil" width="200">
+</p>
+<p align="center">
+  <img src="capturas/mapa-fotos.png" alt="Fotos de un país visitado en el mapa" width="640">
 </p>
 
 ## Novedades de Orbit 2.4
@@ -155,7 +163,7 @@ Todo se sincroniza al momento entre tus dispositivos si inicias sesión con Goog
 | 🛒 **Lista de la compra** | Apunta lo que falta o díselo a JARVIS («apunta leche y huevos»). Se ordena sola por pasillos y la tachas en el súper desde el móvil. **Compártela con un enlace**: quien viva contigo puede verla y añadir cosas aunque no use Orbit. |
 | 🐷 **Huchas de ahorro** | Crea metas («Viaje a Lisboa: 450 €») y Orbit te dice cuánto apartar al mes y a la semana para llegar a tiempo. |
 | 📈 **Bolsa** | Cartera, lista de seguimiento, análisis, objetivos, avisos de precio y **práctica con dinero ficticio** para aprender sin arriesgar nada. |
-| ✈️ **Viajes** | Mapa del mundo con los países que has visitado y los que quieres conocer, itinerarios, búsqueda de vuelos y alojamiento, tus reservas, la lista de equipaje y **cuentas compartidas**: apunta quién pagó qué y Orbit te dice quién le debe a quién con el menor número de pagos. |
+| ✈️ **Viajes** | Mapa del mundo con los países que has visitado y los que quieres conocer, **fotos de cada viaje y de cada país**, itinerarios, búsqueda de vuelos y alojamiento, tus reservas, la lista de equipaje y **cuentas compartidas**: apunta quién pagó qué y Orbit te dice quién le debe a quién con el menor número de pagos. |
 | 🎓 **Estudio y universidad** | Sesiones de estudio, modo concentración, entregas de Moodle (las que quitas no vuelven a aparecer) y **apuntes con JARVIS**: sube un PDF o una foto y te hace un resumen, un test y tarjetas de repaso. |
 | 🗓️ **Horario de clases** | Orbit reconoce tus clases en el calendario que ya importaste (de la web de horarios de tu universidad) y te enseña tu semana y la próxima clase. Sin apuntarlo dos veces y sin llenarte las tareas de clases. |
 | ⭐ **Expediente** | Tus notas y tu media ponderada por créditos. Pon el peso de cada parte (parcial, prácticas…) y Orbit te dice **qué nota necesitas** para aprobar o llegar a tu objetivo. |
